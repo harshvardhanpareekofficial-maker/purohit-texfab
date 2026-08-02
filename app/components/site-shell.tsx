@@ -1,9 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
+import { siteAsset } from "../site-path";
 
 export function Brand() {
   return (
     <Link className="brand" href="/" aria-label="Purohit Texfab home">
-      <span className="brand-mark" aria-hidden="true"><i>PT</i></span>
+      <span className="brand-mark" aria-hidden="true">
+        <Image
+          src={siteAsset("/brand/purohit-group-logo-tight.png")}
+          alt=""
+          width={639}
+          height={566}
+          priority
+        />
+      </span>
       <span className="brand-name">Purohit<br />Texfab</span>
     </Link>
   );

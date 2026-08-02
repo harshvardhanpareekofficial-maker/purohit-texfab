@@ -13,8 +13,9 @@ export const metadata: Metadata = {
   description:
     "Purohit Texfab turns cotton and cotton-blend briefs into woven fabric in Ichalkaranji, Maharashtra.",
   icons: {
-    icon: `${siteUrl}/favicon.svg`,
-    shortcut: `${siteUrl}/favicon.svg`,
+    icon: `${siteUrl}/brand/purohit-group-symbol.png`,
+    shortcut: `${siteUrl}/brand/purohit-group-symbol.png`,
+    apple: `${siteUrl}/brand/purohit-group-symbol.png`,
   },
   openGraph: {
     title: "Purohit Texfab | Woven in Ichalkaranji",

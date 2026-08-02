@@ -85,28 +85,22 @@ a {
 }
 
 .brand-mark {
-  width: 42px;
-  aspect-ratio: 1;
+  width: 64px;
+  height: 58px;
   display: grid;
   place-items: center;
-  color: var(--cream);
-  border: 1px solid currentColor;
-  background:
-    linear-gradient(90deg, transparent 47%, currentColor 48% 52%, transparent 53%),
-    linear-gradient(transparent 47%, currentColor 48% 52%, transparent 53%);
+  padding: 4px 5px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.78);
+  border-radius: 9px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 8px 28px rgba(0,0,0,.16);
 }
 
-.brand-mark i {
-  width: 26px;
-  height: 26px;
-  display: grid;
-  place-items: center;
-  background: var(--accent);
-  color: white;
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 800;
-  letter-spacing: -.03em;
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .brand-name {
