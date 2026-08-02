@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="8" fill="#ed6841"/>
+  <path d="M10 20h44M10 32h44M10 44h44M20 10v44M32 10v44M44 10v44" stroke="#f4efe6" stroke-width="3"/>
+  <rect x="18" y="18" width="28" height="28" fill="#17243a"/>
+  <text x="32" y="37" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#f4efe6">PT</text>
+</svg>
